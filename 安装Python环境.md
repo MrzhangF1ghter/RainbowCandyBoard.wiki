@@ -3,7 +3,9 @@
 如果在过程中出现错误，尝试更新软件源,然后再重试：<br>
 `sudo apt-get update`<br>
 **step2:** 安装RPi.GPIO和spidev<br>
-先下载安装包（RPi.GPIO安装包和spidev安装包，参见：https://pypi.python.org/pypi/RPi.GPIOhttps://pypi.python.org/pypi/spidev ），然后通过ftp等方式把下载好的文件解压到树莓派上。<br>
+先下载安装包（RPi.GPIO安装包和spidev安装包，参见：
+https://pypi.python.org/pypi/RPi.GPIO  
+https://pypi.python.org/pypi/spidev ），然后通过ftp等方式把下载好的文件解压到树莓派上。   
 **step3:** 接着进入对应的文件夹内，进行安装<br>
 `cd RPI.GPIO.XXX/`<br>
 `sudo python setup.py install`<br><br>
